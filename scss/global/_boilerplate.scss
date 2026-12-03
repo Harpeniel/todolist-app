@@ -1,0 +1,13 @@
+@use '../util/' as u;
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    margin: 0;
+    background: var(--dark-purple);
+    background: linear-gradient(60deg, rgba(118, 79, 140, 1) 0%, rgba(214, 96, 187, 1) 32%, rgba(224, 197, 114, 1) 100%) no-repeat;
+    
+}
