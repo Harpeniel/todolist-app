@@ -11,7 +11,7 @@ app.get('/', (req, res) => {
 })
 
 app.get('/todos', (req, res) => {
-    res.json(db.todosInStorage)
+    res.json(db.getTodos())
 })
 app.post('/todos', (req, res) => {
     db.onUpdateStorage(req.body)
