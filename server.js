@@ -5,7 +5,6 @@ const app = express()
 const port = process.env.PORT || 3000
 app.use(express.static('public'))
 app.use(express.json())
-app.listen(3000, () => console.log(`Server listen at http://localhost:${port}`))
 
 app.get('/', (req, res) => {
     res.sendFile(join(__dirname, '/views/index.html'))
@@ -40,3 +39,4 @@ app.put('/todos/:id', (req, res) => {
 app.use((req, res) => {
     res.json({message: '404: page not found', data: 'no data'})
 })
+app.listen(port, () => console.log(`Server listen at http://localhost:${port}`))
