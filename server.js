@@ -2,7 +2,7 @@ const express = require('express')
 const {join} = require('node:path')
 const db = require('./db/todos.js')
 const app = express()
-const port = 3000
+const port = process.env.PORT || 3000
 app.use(express.static('public'))
 app.use(express.json())
 app.listen(3000, () => console.log(`Server listen at http://localhost:${port}`))
