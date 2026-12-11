@@ -1,7 +1,7 @@
 const {readFileSync, writeFileSync} = require('fs')
 const { join } = require('path')
 const filePath = join(__dirname, '..', 'todos.json')
-let todosInStorage = JSON.parse(readFileSync(filePath, {encoding: 'utf-8'}))
+
 
 /**
  * @typedef Todo 
